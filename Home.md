@@ -5,7 +5,7 @@ A python library to generate simple structured 2.5D and 3D cell-based VTK models
 
 ![modelator01](uploads/47d1c4ae00dd40be2c345441b1a046a0/modelator01.png)
 
-**[README](https://github.com/beppobn/geomodelator/blob/master/README.md)**
+**[README](https://github.com/bnakaten/geomodelator/blob/master/README.md)**
 
 **[1. Requirements](Requirements)**
 
